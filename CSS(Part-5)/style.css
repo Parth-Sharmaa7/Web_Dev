@@ -1,0 +1,168 @@
+/* #container {
+  height: 400px;
+  width: 80%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 500px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+} */
+
+/*  @ flex direction */
+
+/* #container {
+  height: 400px;
+  width: 80%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  /* flex-direction: row-reverse; */
+/* flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 500px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+} */
+
+/* @justify content */
+
+/* #container {
+  height: 400px;
+  width: 80%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-direction: column;
+  justify-content:
+    center, flex-start, flex-end, space-between, space-around, space-evenly;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 500px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+} */
+
+/* @ flex wrap */
+
+/* #container {
+  height: 400px;
+  width: 80%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-wrap: wrap-reverse;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 500px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+} */
+
+/* #container {
+  height: 400px;
+  width: 80%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  align-content: flex-end;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 300px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+} */
+
+/* @ flex sizing */
+
+#container {
+  height: 600px;
+  width: 50%;
+  background-color: rgb(208, 224, 224);
+  margin: 10px auto;
+  border: 2px solid black;
+  display: flex;
+  /* flex-direction: row-reverse; */
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  align-content: flex-start;
+}
+#org {
+  align-self: flex-start;
+  /* flex-basis: 50px; */
+  /* flex-grow: 10; */
+  flex-shrink: 1;
+}
+
+#blue {
+  /* flex-basis: 440px; */
+  /* flex-grow: 10; */
+  flex-shrink: 3;
+}
+
+h1 {
+  text-align: center;
+}
+
+#container div {
+  height: 100px;
+  width: 50px;
+  color: white;
+  text-align: center;
+  font-size: 1.5em;
+}

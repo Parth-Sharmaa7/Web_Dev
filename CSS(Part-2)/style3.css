@@ -1,0 +1,11 @@
+.parent {
+  color: red;
+  font-family: Arial, sans-serif;
+  background-color: lightyellow;
+  border: 2px solid black;
+  padding: 20px;
+}
+
+.child {
+  color: blue;
+}

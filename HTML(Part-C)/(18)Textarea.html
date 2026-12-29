@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radiobutton</title>
+  </head>
+  <body>
+    <form action="/server">
+      <input type="checkbox" id="age" name="age" checked />
+      <label for="age"> i am 18+ </label>
+      <div>
+        <input type="radio" name="company1" id="jio" value="jio" />
+        <label for="jio">jio</label>
+        <input type="radio" name="company2" id="airtel" value="airtel" />
+        <label for="airtel">airtel</label>
+        <input type="radio" name="company2" id="Vi" value="Vi" />
+        <label for="Vi">Vi</label>
+      </div>
+      <div>
+        choose your gender:
+        <input type="checkbox" name="gender" id="male" value="male" />
+        <label for="male">male</label>
+        <input type="checkbox" name="gender" id="female" value="female" />
+        <label for="female">female</label>
+      </div>
+      <div>
+        choose your profession:
+        <select name="profession" id="profession">
+          <option value="developer">developer</option>
+          <option value="designer">designer</option>
+        </select>
+      </div>
+      <label for="volume">volume</label>
+      <input type="range" id="volume" min="0" max="69" name="vol" />
+
+      <label for="feedback"> pls provide Backchodi:</label>
+      <textarea
+        id="feedback"
+        name="feedback"
+        placeholder="yaah pr likh"
+      ></textarea>
+
+      <button>Submit</button>
+    </form>
+  </body>
+</html>

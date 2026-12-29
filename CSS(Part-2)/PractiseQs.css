@@ -1,0 +1,17 @@
+* {
+  font-family: courier new;
+}
+
+h1 {
+  color: white;
+}
+
+#searchbtn {
+  background-color: black;
+  color: white;
+}
+
+#login,
+#register {
+  background-color: aqua;
+}

@@ -1,0 +1,53 @@
+/* h1 {
+  text-align: center;
+}
+h3 {
+  text-align: right;
+}
+
+h4 {
+  text-align: justify;
+} */
+
+/* h1 {
+  text-align: center;
+  text-decoration: red underline;
+  letter-spacing: 100px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+h3 {
+  text-align: right;
+  text-decoration: blue overline;
+}
+
+h2 {
+  text-align: justify;
+  text-decoration: purple line-through;
+}
+
+p {
+  text-align: justify;
+  font-weight: 100;
+  line-height: 2.9;
+}
+
+h2 {
+  font-weight: 900;
+}
+button {
+  color: white;
+  background-color: blue;
+} */
+
+h1 {
+  font-family: Arial sans-serif;
+  color: red;
+  text-align: center;
+  font-size: 69px;
+  font-weight: 900;
+  letter-spacing: 10px;
+  line-height: 1.5;
+  text-decoration: line-through;
+  text-transform: uppercase;
+}

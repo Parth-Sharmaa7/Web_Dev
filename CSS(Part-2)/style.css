@@ -1,0 +1,88 @@
+/* Universal Selector */
+* {
+  font-family: "Courier New", Courier, monospace;
+  background-color: rgba(164, 72, 72, 0);
+}
+
+/* ID Selectors */
+
+#Bob {
+  background-color: black;
+}
+
+#login {
+  background-color: rgb(138, 96, 96);
+}
+
+.upvote {
+  background-color: rgb(255, 255, 255);
+}
+
+/* descendent selector */
+.post a {
+  color: purple;
+  background-color: rgb(235, 235, 13);
+}
+
+nav ul li a {
+  color: red;
+}
+p + h3 {
+  text-decoration: overline;
+}
+
+.upvote + button {
+  background-color: blue;
+}
+
+div > p {
+  background-color: orange;
+}
+
+/* attribute selector */
+input[type="text"] {
+  color: violet;
+}
+
+input[type="password"] {
+  color: red;
+}
+
+/* pseudoclass selector */
+button:hover {
+  background-color: black;
+  color: white;
+}
+
+p:active {
+  font-weight: bold;
+  color: goldenrod;
+}
+
+.post:nth-of-type(1) {
+  background-color: aqua;
+}
+
+input[type="radio"]:checked + label {
+  color: red;
+  font-weight: bold;
+}
+
+/* pseudoelement
+ */
+
+h1::first-letter {
+  color: pink;
+}
+
+p::first-line {
+  color: orange;
+}
+
+p::selection {
+  background-color: megenta;
+}
+
+body {
+  background-color: aliceblue;
+}
